@@ -14,9 +14,7 @@
 
 <br>
 
-Organizations sit on mountains of information they rarely examine. Spreadsheets, old records, and research locked inside PDFs pile up. A 2020 IDC study for Seagate found that 68 percent of all business data goes completely unused.
-
-That raw material is where every project begins. I dig into the records first, uncover the metrics, and shape them into a clear narrative. The visual design comes only after the story takes form. Every piece keeps the methodology and the limits of the data right on the page alongside the charts so the context remains transparent.
+Organizations sit on mountains of information they rarely examine. Spreadsheets, old records, and research locked inside PDFs pile up. Digging through data, finding out what's actually happening behind the rows and columns is my favorite part. I don't dive into design until I've figured out how to tell the story. And when I do build the charts, I place the caveats and collection methods right next to them so you can see where the numbers come from, and where they fall short.
 
 <br>
 
