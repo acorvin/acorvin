@@ -14,7 +14,7 @@
 
 <br>
 
-Organizations sit on mountains of information they rarely examine. Spreadsheets, old records, and research locked inside PDFs pile up. Digging through data, finding out what's actually happening behind the rows and columns is my favorite part. I don't dive into design until I've figured out how to tell the story. And when I do build the charts, I place the caveats and collection methods right next to them so you can see where the numbers come from, and where they fall short.
+Organizations sit on mountains of information they don't have time to examine. Spreadsheets, old records, and research locked inside PDFs pile up. Digging through data, finding out what's actually happening behind the rows and columns is my favorite part. I don't dive into design until I've figured out how to tell the story. And when I do build the charts, I place the caveats and collection methods right next to them so you can see where the numbers come from, and where they fall short.
 
 <br>
 
